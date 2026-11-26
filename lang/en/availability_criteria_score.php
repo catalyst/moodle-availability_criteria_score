@@ -23,17 +23,17 @@
  * @license     http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
+$string['choosecriteria'] = 'Choose criteria';
+$string['choosescore'] = 'Choose score';
+$string['description'] = 'Require students to achieve a specified criteria score.';
+$string['error_loading_requirements'] = 'Error with criteria score restriction';
+$string['label_max'] = 'Maximum grade percentage (exclusive)';
+$string['label_min'] = 'Minimum grade percentage (inclusive)';
+$string['option_max'] = 'must be <';
+$string['option_min'] = 'must be &#x2265;';
 $string['pluginname'] = 'Restriction by criteria score';
 $string['privacy:metadata'] = 'The Restriction by criteria score plugin does not store any personal data.';
-$string['description'] = 'Require students to achieve a specified criteria score.';
-$string['title'] = 'Criteria Score';
 $string['requires_criteria_both'] = 'Requires score greater than or equal to <b>{$a->min}</b> and less than <b>{$a->max}</b> in <b>{$a->criteria}</b> from <b>{$a->activity}</b>';
 $string['requires_criteria_greater'] = 'Requires score greater than or equal to <b>{$a->min}</b> in <b>{$a->criteria}</b> from <b>{$a->activity}</b>';
 $string['requires_criteria_less'] = 'Requires score less than <b>{$a->max}</b> in <b>{$a->criteria}</b> from <b>{$a->activity}</b>';
-$string['choosescore'] = 'Choose score';
-$string['choosecriteria'] = 'Choose criteria';
-$string['error_loading_requirements'] = 'Error with criteria score restriction';
-$string['label_min'] = 'Minimum grade percentage (inclusive)';
-$string['label_max'] = 'Maximum grade percentage (exclusive)';
-$string['option_min'] = 'must be &#x2265;';
-$string['option_max'] = 'must be <';
+$string['title'] = 'Criteria Score';
