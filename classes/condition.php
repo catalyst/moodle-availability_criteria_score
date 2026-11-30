@@ -35,7 +35,6 @@ require_once($CFG->dirroot . '/mod/assign/locallib.php');
  * @license     http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 class condition extends \core_availability\condition {
-
     /**
      * @var int Grade item ID
      */
@@ -112,15 +111,17 @@ class condition extends \core_availability\condition {
             return false;
         }
 
-        $gradinginstance = $DB->get_record('grading_instances', array('definitionid'  => $criteria->definitionid,
+        $gradinginstance = $DB->get_record('grading_instances', ['definitionid'  => $criteria->definitionid,
             'itemid' => $usergrade->id,
-            'status'  => \gradingform_instance::INSTANCE_STATUS_ACTIVE));
+            'status'  => \gradingform_instance::INSTANCE_STATUS_ACTIVE]);
         if ($gradinginstance == null) {
             return false;
         }
 
-        $filling = $DB->get_record('gradingform_guide_fillings',
-            array('instanceid' => $gradinginstance->id, 'criterionid' => $criteria->id));
+        $filling = $DB->get_record(
+            'gradingform_guide_fillings',
+            ['instanceid' => $gradinginstance->id, 'criterionid' => $criteria->id]
+        );
         if ($filling == null) {
             return false;
         }
@@ -189,7 +190,7 @@ class condition extends \core_availability\condition {
      * @return \stdClass Structure object
      */
     public function save() {
-        $result = (object)array('type' => 'criterion');
+        $result = (object)['type' => 'criterion'];
         if ($this->gradeitemid) {
             $result->gradeitemid = $this->gradeitemid;
         }
